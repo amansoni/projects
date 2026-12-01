@@ -40,11 +40,11 @@ export function Counter({ to, prefix = '', suffix = '', decimals = 0, duration =
 
 export function Section({ id, eyebrow, title, children, intro, className = '' }) {
   return (
-    <section id={id} className={`relative mx-auto max-w-7xl scroll-mt-20 px-5 py-24 sm:px-8 md:py-32 ${className}`}>
-      <Reveal className="mx-auto mb-14 max-w-3xl text-center">
-        <p className="mb-4 text-xs font-semibold uppercase tracking-[0.25em] text-brand">{eyebrow}</p>
-        <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl md:text-5xl">{title}</h2>
-        {intro && <p className="mt-5 text-base text-zinc-400 sm:text-lg">{intro}</p>}
+    <section id={id} className={`relative mx-auto max-w-6xl scroll-mt-32 px-5 py-16 sm:px-8 md:py-24 ${className}`}>
+      <Reveal className="mb-10 max-w-3xl">
+        <p className="mb-3 text-xs font-semibold uppercase tracking-[0.25em] text-brand">{eyebrow}</p>
+        <h2 className="text-2xl font-bold tracking-tight text-white sm:text-4xl">{title}</h2>
+        {intro && <p className="mt-4 text-base text-zinc-400 sm:text-lg">{intro}</p>}
       </Reveal>
       {children}
     </section>
