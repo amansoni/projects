@@ -1,13 +1,13 @@
 import React from 'react'
 import { createRoot } from 'react-dom/client'
 import { MotionConfig } from 'framer-motion'
-import App from './App.jsx'
-import './index.css'
+import '../index.css'
+import Home from './Home.jsx'
 
 createRoot(document.getElementById('root')).render(
   <React.StrictMode>
     <MotionConfig reducedMotion="user">
-      <App />
+      <Home />
     </MotionConfig>
   </React.StrictMode>,
 )
